@@ -22,7 +22,7 @@ steps:
       - 'managed'
       - '--allow-unauthenticated'
       - '--set-env-vars'
-      - 'LOCATION=us-central1'
+      - 'LOCATION=us-central1,PROJECT_ID=$PROJECT_ID'
 
   # 4. Build Frontend Image
   - name: 'gcr.io/cloud-builders/docker'

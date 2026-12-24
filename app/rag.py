@@ -77,7 +77,7 @@ class RAGSystem:
     
     def generate_answer(self, query, history=[]):
         standalone_query = self.contextualization_query(query, history)
-        docs = self.search(standalone_query, k=5)
+        docs = self.search(standalone_query)
         context = "\n\n".join(docs)
 
         prompt = f"""

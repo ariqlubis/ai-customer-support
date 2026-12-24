@@ -44,7 +44,7 @@ resource "google_cloud_run_v2_service" "rag_service" {
             }
             env {
                 name = "LOCATION"
-                value = var.region
+                value = var.model_location
             }
         }
     }
