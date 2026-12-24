@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-from fastapi import FastAPI
 from fastapi.responses import StreamingResponse
 import json
 from pydantic import BaseModel
@@ -49,8 +48,8 @@ def chat(request: ChatRequest):
         return StreamingResponse(event_generator(), media_type="application/x-ndjson")
 
     except Exception as e:
+        # The details stay in the log: the endpoint is public.
         logger.error(f"Error: {e}")
-        return {"error": str(e)}
         return {"error": "Something went wrong"}
 
 

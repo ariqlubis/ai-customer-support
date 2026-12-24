@@ -9,3 +9,9 @@ variable "region" {
     type = string
     default = "asia-southeast2"
 }
+
+variable "model_location" {
+    description = "Region for the Gemini and embedding models, passed to the backend as LOCATION"
+    type = string
+    default = "us-central1"
+}
